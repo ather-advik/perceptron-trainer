@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "24-perceptron-trainer"
+type: software
+version: 0.1.0
+date-released: 2026-12-25
+license: MIT
+message: "Experimental software. Review attribution and authorship before formal citation."
+abstract: "Train a deterministic binary perceptron over fixed passes and return weights."
