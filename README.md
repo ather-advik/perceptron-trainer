@@ -2,8 +2,6 @@
 
 Train a deterministic binary perceptron over fixed passes and return weights.
 
-Category: AI. 
-
 ## Run
 
 `python -m unittest discover -s tests -v`
