@@ -2,7 +2,7 @@
 
 Train a deterministic binary perceptron over fixed passes and return weights.
 
-Category: AI. Experimental educational software; AI assistance was used.
+Category: AI. 
 
 ## Run
 
